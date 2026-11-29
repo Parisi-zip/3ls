@@ -1,0 +1,1 @@
+{"name":"3ls-web","type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","@google/model-viewer":"^4.0.0"},"devDependencies":{"vite":"^7.0.0","typescript":"^5.9.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0"}}
